@@ -1,10 +1,9 @@
 {
-	"name": "betterfountain",
-	"displayName": "Better Fountain",
+	"name": "betterfountainweb",
+	"displayName": "Better Fountain (Web)",
 	"description": "Fountain autocomplete, syntax highlighting, and export to PDF",
-	"author": "Piers Deseilligny",
+	"author": "Piers Deseilligny / Jason Meisel",
 	"license": "MIT",
-	"aiKey": "0c2689ab-4ce9-416d-a585-c9765b7f4c88",
 	"icon": "icon.png",
 	"version": "1.14.2",
 	"capabilities": {
@@ -17,12 +16,12 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/piersdeseilligny/betterfountain"
+		"url": "https://github.com/jasonmeisel/betterfountain"
 	},
 	"bugs": {
-		"url": "https://github.com/piersdeseilligny/betterfountain/issues"
+		"url": "https://github.com/jasonmeisel/betterfountain/issues"
 	},
-	"publisher": "piersdeseilligny",
+	"publisher": "BetterFountainWeb",
 	"categories": [
 		"Programming Languages",
 		"Other"
