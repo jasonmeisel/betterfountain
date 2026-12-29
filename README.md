@@ -59,6 +59,10 @@ You can modify various options related to PDF Export in the settings, under "Fou
 
 And to get an approximate duration of your screenplay, just look at your status bar, in the bottom right corner.
 
+## Draft releases
+
+To build a VSIX and create a draft GitHub release, set the version in `package.json` and `package-lock.json`, then push a matching tag (for example, `v1.14.2`). The workflow generates release notes and attaches the VSIX to the draft; review and publish it on GitHub when ready. An existing release for the tag must be removed before rerunning the workflow.
+
 ## TODO
 
 Here are some features I would like to add, but don't really have time to right now, in an approximate order of difficulty/priority:
